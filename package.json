@@ -1,5 +1,5 @@
 {
-  "name": "pls-work",
+  "name": "agri",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -16,6 +16,7 @@
     "express": "^5.2.1",
     "groq-sdk": "^0.37.0",
     "openai": "^6.25.0",
+    "papaparse": "^5.5.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "recharts": "^3.7.0",
